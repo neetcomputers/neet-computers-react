@@ -1494,4 +1494,4 @@ label a {
 .paypal-container:hover {
     background: rgba(125, 0, 255, 0.5);
     transition: background 0.15s ease-in-out;
-}
+}// cache buster 1796105459
